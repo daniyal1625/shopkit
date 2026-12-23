@@ -335,7 +335,7 @@ The live demo at [shopkit-pi-eight.vercel.app](https://shopkit-pi-eight.vercel.a
 - **Image uploads are local-only.** Vercel's filesystem is ephemeral, so uploading new product images from the admin UI is not supported on the hosted demo. Product CRUD, stock adjustments, orders and refunds work normally, and the bundled `public/products` images are served as usual.
 - **Payments stay mock-only.** `APP_URL` points at the production alias, so the provider's signed server-to-server webhook reaches the live `/api/webhooks/payments` endpoint.
 - **Rate limits** are in-memory per serverless instance rather than global.
-- **Deployment record:** Vercel project `shopkit` (team `daniyal-5088`) + Neon resource `shopkit-db` from the Vercel Marketplace; `SESSION_SECRET`, `MOCK_WEBHOOK_SECRET`, `APP_URL`, `PAYMENT_PROVIDER` and `PAYMENT_SESSION_TTL_SECONDS` are set as production environment variables.
+- **Deployment:** Vercel project `shopkit` with a Neon Postgres free-tier database provisioned through the Vercel Marketplace. `DATABASE_URL` is injected by the integration; `SESSION_SECRET`, `MOCK_WEBHOOK_SECRET`, `APP_URL`, `PAYMENT_PROVIDER` and `PAYMENT_SESSION_TTL_SECONDS` are set as production environment variables.
 
 ---
 

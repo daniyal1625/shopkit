@@ -4,9 +4,9 @@ A portfolio-quality consumer storefront with a complete checkout flow, a self-co
 
 No real payment account, no real customer data, no external services required. Every payment is a clearly labelled **DEMO** that runs through the same server-to-server, HMAC-signed webhook flow a real PSP would use, so the mock provider can be swapped for a real one without touching the order lifecycle.
 
-> **Live demo:** _[placeholder — replace after deploying, e.g. `https://shopkit-demo.example.com`]_ (mock payments only — never enter real card details)
->
-> **GitHub:** [github.com/daniyal1625/shopkit](https://github.com/daniyal1625/shopkit)
+**Live demo:** [shopkit-pi-eight.vercel.app](https://shopkit-pi-eight.vercel.app) (mock payments only — never enter real card details)
+
+**GitHub:** [github.com/daniyal1625/shopkit](https://github.com/daniyal1625/shopkit)
 
 ---
 
@@ -326,6 +326,16 @@ npm run build && npm run start
 1. Open `/admin` → you are redirected to `/admin/login`.
 2. Sign in with the `ADMIN_EMAIL` / `ADMIN_PASSWORD` you configured.
 3. Explore the dashboard, create or edit a product (upload a real PNG/JPEG/WebP up to 3 MB, adjust stock with a reason), then open an order and walk it through fulfillment → shipped → delivered → refund, or cancel a pending order.
+
+### Hosted demo notes (Vercel + Neon)
+
+The live demo at [shopkit-pi-eight.vercel.app](https://shopkit-pi-eight.vercel.app) runs the same build on Vercel with a Neon Postgres free-tier database, migrated and seeded with the same fictional data:
+
+- **Admin login:** `admin@example.com` / `shopkit-demo-pass-2026` — demo-only credentials for the hosted sandbox. The database holds no real data and can be re-seeded at any time.
+- **Image uploads are local-only.** Vercel's filesystem is ephemeral, so uploading new product images from the admin UI is not supported on the hosted demo. Product CRUD, stock adjustments, orders and refunds work normally, and the bundled `public/products` images are served as usual.
+- **Payments stay mock-only.** `APP_URL` points at the production alias, so the provider's signed server-to-server webhook reaches the live `/api/webhooks/payments` endpoint.
+- **Rate limits** are in-memory per serverless instance rather than global.
+- **Deployment record:** Vercel project `shopkit` (team `daniyal-5088`) + Neon resource `shopkit-db` from the Vercel Marketplace; `SESSION_SECRET`, `MOCK_WEBHOOK_SECRET`, `APP_URL`, `PAYMENT_PROVIDER` and `PAYMENT_SESSION_TTL_SECONDS` are set as production environment variables.
 
 ---
 

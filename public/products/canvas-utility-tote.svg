@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Canvas utility tote illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2ecdf"/>
+      <stop offset="1" stop-color="#e5dac5"/>
+    </linearGradient>
+    <pattern id="canvas" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#e6d5b7"/>
+      <path d="M0 7h14M7 0v14" stroke="#d9c5a1" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="296" r="212" fill="#f9f5ec"/>
+  <ellipse cx="400" cy="500" rx="210" ry="20" fill="#1b2a22" opacity=".13"/>
+  <!-- handles -->
+  <path d="M310 236c0-96 30-142 90-142s90 46 90 142" fill="none" stroke="#2f5d50" stroke-width="20" stroke-linecap="round"/>
+  <path d="M352 236c0-66 16-98 48-98s48 32 48 98" fill="none" stroke="#4f7a68" stroke-width="10" stroke-linecap="round"/>
+  <!-- bag body -->
+  <path d="M232 236h336l26 250c2 16-10 28-26 28H232c-16 0-28-12-26-28z" fill="url(#canvas)" stroke="#8a6b3e" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M232 236h336l4 34H228z" fill="#d6c09b" stroke="#8a6b3e" stroke-width="6" stroke-linejoin="round"/>
+  <!-- stitches -->
+  <path d="M250 288h300" stroke="#8a6b3e" stroke-width="4" stroke-dasharray="12 10" stroke-linecap="round"/>
+  <!-- patch pocket -->
+  <rect x="296" y="344" width="160" height="120" rx="14" fill="#c85a38" stroke="#9e4327" stroke-width="5"/>
+  <path d="M322 384h108M322 410h76" stroke="#fbf8f1" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+  <circle cx="428" cy="436" r="9" fill="#e3a84f"/>
+  <!-- side rivets -->
+  <circle cx="268" cy="300" r="9" fill="#d9a441" stroke="#8a6b3e" stroke-width="3"/>
+  <circle cx="532" cy="300" r="9" fill="#d9a441" stroke="#8a6b3e" stroke-width="3"/>
+  <!-- tag -->
+  <g transform="rotate(8 552 300)">
+    <rect x="536" y="272" width="32" height="52" rx="6" fill="#fbf8f1" stroke="#8a6b3e" stroke-width="4"/>
+    <circle cx="552" cy="286" r="4" fill="#2f5d50"/>
+  </g>
+  <!-- leaf -->
+  <g transform="rotate(-28 170 160)">
+    <path d="M150 180c0-40 30-72 74-76 0 44-28 72-74 76z" fill="#4f7a68"/>
+    <path d="M150 180c22-24 44-46 70-70" stroke="#2f5d50" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <circle cx="628" cy="150" r="8" fill="#e3a84f"/>
+</svg>

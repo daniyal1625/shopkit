@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Brass task lamp illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9ebe3"/>
+      <stop offset="1" stop-color="#d6dccd"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2cd7d"/>
+      <stop offset=".55" stop-color="#d9a441"/>
+      <stop offset="1" stop-color="#a87a26"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d98a" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f6d98a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="300" r="212" fill="#f8f6ee"/>
+  <!-- desk -->
+  <rect y="488" width="800" height="112" fill="#b98a58"/>
+  <rect y="488" width="800" height="8" fill="#a47646"/>
+  <!-- light cone -->
+  <path d="M270 210L150 488h330L318 210z" fill="url(#glow)"/>
+  <!-- base -->
+  <ellipse cx="540" cy="480" rx="120" ry="26" fill="#8f6420"/>
+  <ellipse cx="540" cy="470" rx="120" ry="26" fill="url(#brass)"/>
+  <!-- lower arm -->
+  <path d="M540 466L452 306" stroke="#a87a26" stroke-width="22" stroke-linecap="round"/>
+  <path d="M540 466L452 306" stroke="url(#brass)" stroke-width="14" stroke-linecap="round"/>
+  <!-- upper arm -->
+  <path d="M452 306L302 196" stroke="#a87a26" stroke-width="22" stroke-linecap="round"/>
+  <path d="M452 306L302 196" stroke="url(#brass)" stroke-width="14" stroke-linecap="round"/>
+  <!-- joints -->
+  <circle cx="452" cy="306" r="20" fill="#8f6420"/>
+  <circle cx="452" cy="306" r="12" fill="#f2cd7d"/>
+  <circle cx="302" cy="196" r="18" fill="#8f6420"/>
+  <circle cx="302" cy="196" r="10" fill="#f2cd7d"/>
+  <circle cx="540" cy="462" r="22" fill="#8f6420"/>
+  <circle cx="540" cy="462" r="13" fill="#f2cd7d"/>
+  <!-- shade -->
+  <g transform="rotate(24 300 196)">
+    <path d="M226 196c0-44 34-74 74-74s74 30 74 74c0 12-10 18-20 18h-108c-10 0-20-6-20-18z" fill="url(#brass)" stroke="#8f6420" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="300" cy="212" rx="74" ry="16" fill="#f7e3a6" stroke="#8f6420" stroke-width="5"/>
+    <ellipse cx="300" cy="214" rx="26" ry="10" fill="#fbf8f1"/>
+  </g>
+  <!-- glow rays -->
+  <g stroke="#e3a84f" stroke-width="5" stroke-linecap="round" opacity=".7">
+    <path d="M300 262v22M246 250l-12 18M354 250l12 18"/>
+  </g>
+  <!-- book -->
+  <g transform="rotate(-4 250 486)">
+    <rect x="196" y="458" width="150" height="26" rx="5" fill="#fbf8f1" stroke="#1b2a22" stroke-width="4"/>
+    <rect x="204" y="464" width="8" height="20" fill="#c85a38"/>
+    <rect x="190" y="476" width="162" height="10" rx="4" fill="#dfe8df" stroke="#1b2a22" stroke-width="4"/>
+  </g>
+  <circle cx="640" cy="180" r="9" fill="#e3a84f" opacity=".8"/>
+  <circle cx="676" cy="230" r="5" fill="#2f5d50" opacity=".55"/>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Copper herb scissors illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7ebdd"/>
+      <stop offset="1" stop-color="#ecd3bd"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3b184"/>
+      <stop offset=".5" stop-color="#c85a38"/>
+      <stop offset="1" stop-color="#9e4327"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="300" r="205" fill="#fbf3e7"/>
+  <!-- herb sprigs -->
+  <g stroke="#2f5d50" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M180 470c60-40 106-100 140-190"/>
+    <path d="M640 470c-50-44-88-100-118-176"/>
+  </g>
+  <g fill="#4f7a68">
+    <ellipse cx="212" cy="404" rx="30" ry="14" transform="rotate(-52 212 404)"/>
+    <ellipse cx="268" cy="390" rx="30" ry="14" transform="rotate(24 268 390)"/>
+    <ellipse cx="262" cy="344" rx="28" ry="13" transform="rotate(-58 262 344)"/>
+    <ellipse cx="316" cy="336" rx="28" ry="13" transform="rotate(20 316 336)"/>
+    <ellipse cx="312" cy="296" rx="24" ry="11" transform="rotate(-60 312 296)"/>
+    <ellipse cx="588" cy="402" rx="30" ry="14" transform="rotate(52 588 402)"/>
+    <ellipse cx="534" cy="392" rx="30" ry="14" transform="rotate(-22 534 392)"/>
+    <ellipse cx="558" cy="340" rx="28" ry="13" transform="rotate(58 558 340)"/>
+    <ellipse cx="506" cy="342" rx="28" ry="13" transform="rotate(-20 506 342)"/>
+    <ellipse cx="522" cy="298" rx="24" ry="11" transform="rotate(60 522 298)"/>
+  </g>
+  <!-- scissors: blades crossed -->
+  <g transform="rotate(-38 400 310)">
+    <path d="M400 260L250 110c-14-14-36 0-26 18l150 170z" fill="url(#copper)" stroke="#8a3a22" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M400 260l150-150c14-14 36 0 26 18L426 298z" fill="url(#copper)" stroke="#8a3a22" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="400" cy="290" r="16" fill="#fbf8f1" stroke="#8a3a22" stroke-width="6"/>
+    <!-- handles -->
+    <path d="M392 300c-34 24-84 62-92 104-8 40 26 70 64 50 34-18 52-70 34-140z" fill="none" stroke="url(#copper)" stroke-width="22" stroke-linecap="round"/>
+    <path d="M408 300c34 24 84 62 92 104 8 40-26 70-64 50-34-18-52-70-34-140z" fill="none" stroke="url(#copper)" stroke-width="22" stroke-linecap="round"/>
+  </g>
+  <circle cx="180" cy="140" r="10" fill="#e3a84f"/>
+  <circle cx="632" cy="150" r="7" fill="#c85a38"/>
+  <circle cx="610" cy="110" r="5" fill="#2f5d50" opacity=".55"/>
+</svg>

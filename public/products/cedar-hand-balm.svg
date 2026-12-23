@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cedar hand balm illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5ece2"/>
+      <stop offset="1" stop-color="#ead8c5"/>
+    </linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#e9efe9"/>
+      <stop offset="1" stop-color="#c7d5cb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="296" r="212" fill="#fbf6ef"/>
+  <ellipse cx="400" cy="492" rx="220" ry="22" fill="#6b3a22" opacity=".16"/>
+  <!-- cedar sprig -->
+  <g stroke="#2f5d50" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M132 482c76-52 128-122 162-222"/>
+    <path d="M596 480c-60-48-102-110-132-198"/>
+  </g>
+  <g fill="#4f7a68">
+    <ellipse cx="168" cy="432" rx="30" ry="13" transform="rotate(-46 168 432)"/>
+    <ellipse cx="220" cy="428" rx="30" ry="13" transform="rotate(26 220 428)"/>
+    <ellipse cx="216" cy="374" rx="28" ry="12" transform="rotate(-52 216 374)"/>
+    <ellipse cx="266" cy="366" rx="28" ry="12" transform="rotate(24 266 366)"/>
+    <ellipse cx="260" cy="318" rx="24" ry="11" transform="rotate(-58 260 318)"/>
+    <ellipse cx="556" cy="430" rx="30" ry="13" transform="rotate(48 556 430)"/>
+    <ellipse cx="506" cy="426" rx="30" ry="13" transform="rotate(-24 506 426)"/>
+    <ellipse cx="528" cy="372" rx="28" ry="12" transform="rotate(54 528 372)"/>
+    <ellipse cx="480" cy="368" rx="28" ry="12" transform="rotate(-22 480 368)"/>
+    <ellipse cx="498" cy="322" rx="24" ry="11" transform="rotate(58 498 322)"/>
+  </g>
+  <!-- jar body -->
+  <path d="M296 292h208v152c0 22-16 38-38 38H334c-22 0-38-16-38-38z" fill="#e8b98c" stroke="#1b2a22" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M316 320c14 60 14 102 6 130" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".4"/>
+  <!-- label -->
+  <rect x="322" y="330" width="156" height="112" rx="14" fill="#fbf8f1" stroke="#1b2a22" stroke-width="5"/>
+  <path d="M352 404c0-28 22-48 52-48 0 30-20 48-52 48z" fill="#2f5d50"/>
+  <path d="M352 404c16-16 32-30 48-44" stroke="#dfe8df" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <rect x="414" y="366" width="42" height="10" rx="5" fill="#c85a38"/>
+  <rect x="414" y="386" width="30" height="8" rx="4" fill="#1b2a22" opacity=".5"/>
+  <!-- lid -->
+  <rect x="282" y="240" width="236" height="56" rx="18" fill="url(#tin)" stroke="#1b2a22" stroke-width="6"/>
+  <path d="M318 240v56M482 240v56" stroke="#1b2a22" stroke-width="4" opacity=".35"/>
+  <path d="M340 258c36-8 84-8 120 0" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+  <!-- drop -->
+  <path d="M622 200c16 22 24 36 24 48 0 14-10 24-24 24s-24-10-24-24c0-12 8-26 24-48z" fill="#e3a84f"/>
+  <circle cx="650" cy="150" r="7" fill="#c85a38"/>
+  <circle cx="164" cy="176" r="6" fill="#2f5d50" opacity=".5"/>
+</svg>

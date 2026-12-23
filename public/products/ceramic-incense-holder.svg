@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ceramic incense holder illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8ece7"/>
+      <stop offset="1" stop-color="#d6ddd6"/>
+    </linearGradient>
+    <linearGradient id="ceramic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf8f1"/>
+      <stop offset="1" stop-color="#cfd8cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="296" r="212" fill="#f8f7f1"/>
+  <!-- table -->
+  <rect y="474" width="800" height="126" fill="#b6a58e"/>
+  <rect y="474" width="800" height="8" fill="#9f8d76"/>
+  <ellipse cx="400" cy="492" rx="190" ry="22" fill="#1b2a22" opacity=".16"/>
+  <!-- holder dish -->
+  <path d="M236 420c0 44 74 74 164 74s164-30 164-74z" fill="url(#ceramic)" stroke="#1b2a22" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="400" cy="420" rx="164" ry="46" fill="#fbf8f1" stroke="#1b2a22" stroke-width="6"/>
+  <ellipse cx="400" cy="424" rx="118" ry="28" fill="#dfe8df"/>
+  <path d="M320 432c40 14 120 14 160 0" fill="none" stroke="#2f5d50" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <!-- ash + stick -->
+  <ellipse cx="430" cy="420" rx="26" ry="9" fill="#6b6258"/>
+  <path d="M414 416L296 186" stroke="#6b3a22" stroke-width="10" stroke-linecap="round"/>
+  <!-- ember -->
+  <circle cx="296" cy="186" r="10" fill="#c85a38"/>
+  <circle cx="296" cy="186" r="5" fill="#f6cf87"/>
+  <!-- smoke -->
+  <path d="M292 164c-26-22 20-40-6-66 16-22 44-10 40-38" fill="none" stroke="#8fa5a0" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <path d="M276 132c-18-16 10-28-4-46" fill="none" stroke="#8fa5a0" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+  <!-- decorative bowl stripe -->
+  <path d="M274 452c80 26 172 26 252 0" fill="none" stroke="#c85a38" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <!-- zen stone -->
+  <ellipse cx="640" cy="474" rx="46" ry="20" fill="#2f5d50" opacity=".75"/>
+  <ellipse cx="636" cy="450" rx="30" ry="14" fill="#2f5d50" opacity=".55"/>
+  <!-- sprig -->
+  <g transform="rotate(20 150 420)">
+    <path d="M150 466c4-40 16-70 38-96" fill="none" stroke="#2f5d50" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="170" cy="396" rx="26" ry="11" transform="rotate(-64 170 396)" fill="#4f7a68"/>
+    <ellipse cx="198" cy="404" rx="24" ry="10" transform="rotate(-16 198 404)" fill="#2f5d50"/>
+    <ellipse cx="190" cy="360" rx="20" ry="9" transform="rotate(-68 190 360)" fill="#dfe8df" stroke="#2f5d50" stroke-width="3"/>
+  </g>
+  <circle cx="642" cy="150" r="8" fill="#e3a84f"/>
+</svg>

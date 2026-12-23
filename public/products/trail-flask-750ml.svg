@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Trail flask illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe9e6"/>
+      <stop offset="1" stop-color="#c8d9d4"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4f6f3"/>
+      <stop offset=".45" stop-color="#d6ded9"/>
+      <stop offset="1" stop-color="#a9b8b1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="292" r="212" fill="#f4f7f3"/>
+  <!-- mountains -->
+  <path d="M90 470L250 300l70 76 78-120 130 198 70-72 112 88z" fill="#9dbfb2" opacity=".7"/>
+  <path d="M90 470L250 300l40 44 22 26 66-70 100 152 60-62 112 88z" fill="#2f5d50" opacity=".24"/>
+  <rect y="470" width="800" height="130" fill="#b7cfc6"/>
+  <!-- flask -->
+  <ellipse cx="400" cy="486" rx="120" ry="18" fill="#1b2a22" opacity=".14"/>
+  <path d="M330 96h140l-6 104c40 26 62 74 62 130l-10 130c-2 20-18 34-38 34h-156c-20 0-36-14-38-34l-10-130c0-56 22-104 62-130z" fill="url(#steel)" stroke="#1b2a22" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="322" y="70" width="156" height="44" rx="12" fill="#1b2a22"/>
+  <rect x="322" y="98" width="156" height="8" fill="#c85a38"/>
+  <!-- loop -->
+  <path d="M478 86c44-8 70 16 66 52" fill="none" stroke="#1b2a22" stroke-width="12" stroke-linecap="round"/>
+  <!-- band -->
+  <rect x="316" y="316" width="168" height="92" fill="#c85a38" opacity=".92"/>
+  <path d="M340 362l26-28 22 24 20-20 26 26" fill="none" stroke="#fbf8f1" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M316 316h168M316 408h168" stroke="#1b2a22" stroke-width="5"/>
+  <!-- highlight -->
+  <path d="M352 240c-10 18-16 40-16 62l6 78" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+  <!-- pine -->
+  <path d="M188 470l-34-58h22l-28-50h22l-26-48 44-30 44 30-26 48h22l-28 50h22z" fill="#2f5d50" opacity=".75"/>
+  <rect x="180" y="470" width="16" height="26" fill="#204035"/>
+  <!-- sun -->
+  <circle cx="630" cy="130" r="30" fill="#e3a84f" opacity=".85"/>
+</svg>

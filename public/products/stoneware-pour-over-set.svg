@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Stoneware pour-over set illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e9d8"/>
+      <stop offset="1" stop-color="#edd8c0"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#dfe8df" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="310" r="200" fill="#f7efe2"/>
+  <rect y="466" width="800" height="134" fill="#e2c7a9"/>
+  <rect y="466" width="800" height="8" fill="#d3b390"/>
+  <ellipse cx="400" cy="478" rx="180" ry="16" fill="#b9926c" opacity=".35"/>
+  <!-- carafe -->
+  <path d="M330 250h140l22 130c6 38-20 74-58 80H366c-38-6-64-42-58-80z" fill="url(#glass)" stroke="#2f5d50" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M352 350h96c4 28-14 52-44 56h-8c-30-4-48-28-44-56z" fill="#4a2c1a" opacity=".8"/>
+  <path d="M360 290c14 10 66 10 80 0" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <path d="M452 320c34-4 56 14 54 40-2 24-24 38-52 34" fill="none" stroke="#2f5d50" stroke-width="10" stroke-linecap="round"/>
+  <!-- collar + dripper -->
+  <rect x="322" y="232" width="156" height="22" rx="11" fill="#2f5d50"/>
+  <path d="M320 92h160l-30 132c-4 16-18 26-34 26h-32c-16 0-30-10-34-26z" fill="#c85a38"/>
+  <path d="M320 92h160l-4 18H324z" fill="#a84a2c"/>
+  <path d="M354 132l6 94M384 132l2 100M416 132l-2 100M446 132l-6 94" stroke="#a84a2c" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <rect x="312" y="82" width="176" height="16" rx="8" fill="#2f5d50"/>
+  <!-- steam -->
+  <path d="M360 58c-12-12 10-20-2-34M400 52c-12-12 10-20-2-34M440 58c-12-12 10-20-2-34" fill="none" stroke="#2f5d50" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+  <!-- beans -->
+  <g fill="#4a2c1a">
+    <ellipse cx="178" cy="468" rx="18" ry="12" transform="rotate(-24 178 468)"/>
+    <ellipse cx="222" cy="486" rx="18" ry="12" transform="rotate(18 222 486)"/>
+    <ellipse cx="600" cy="472" rx="18" ry="12" transform="rotate(28 600 472)"/>
+  </g>
+  <path d="M164 476c10-8 16-12 28-16M596 464c10-4 18-8 28-14M214 478c10 2 16 6 24 14" stroke="#d9b48c" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- mug -->
+  <path d="M560 372h96l-10 82c-2 16-14 26-30 26h-16c-16 0-28-10-30-26z" fill="#fbf8f1" stroke="#2f5d50" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M654 392c26 0 38 16 36 36-2 18-18 30-42 28" fill="none" stroke="#2f5d50" stroke-width="9" stroke-linecap="round"/>
+  <path d="M576 372h64" stroke="#c85a38" stroke-width="8" stroke-linecap="round"/>
+</svg>

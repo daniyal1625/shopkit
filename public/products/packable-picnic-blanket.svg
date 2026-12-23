@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Packable picnic blanket illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef2e0"/>
+      <stop offset="1" stop-color="#dbe5c8"/>
+    </linearGradient>
+    <pattern id="plaid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <rect width="56" height="56" fill="#fbf8f1"/>
+      <rect x="0" y="0" width="56" height="14" fill="#c85a38" opacity=".85"/>
+      <rect x="0" y="0" width="14" height="56" fill="#c85a38" opacity=".85"/>
+      <rect x="0" y="0" width="56" height="5" fill="#2f5d50" opacity=".55"/>
+      <rect x="0" y="0" width="5" height="56" fill="#2f5d50" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="290" r="212" fill="#f9f7ee"/>
+  <!-- grass -->
+  <path d="M0 480c120-26 230-24 400-4 170-20 280-18 400 6v118H0z" fill="#a9c391"/>
+  <path d="M110 494c10-18 18-22 26 0M160 500c8-16 16-18 22 0M610 498c10-18 18-22 26 0M660 490c8-16 16-18 22 0" fill="none" stroke="#7fa368" stroke-width="5" stroke-linecap="round"/>
+  <!-- blanket roll -->
+  <g transform="rotate(-6 400 330)">
+    <rect x="168" y="230" width="470" height="200" rx="34" fill="url(#plaid)" stroke="#1b2a22" stroke-width="6"/>
+    <!-- roll end -->
+    <ellipse cx="198" cy="330" rx="46" ry="98" fill="#f7efe2" stroke="#1b2a22" stroke-width="6"/>
+    <path d="M198 244c-24 20-30 80 0 100 22 16 44-8 40-40-4-28-20-38-24-60-6 26-22 40-18 66 4 22 22 26 34 14" fill="none" stroke="#c85a38" stroke-width="7" stroke-linecap="round"/>
+    <!-- strap -->
+    <rect x="392" y="214" width="44" height="232" rx="12" fill="#2f5d50" stroke="#1b2a22" stroke-width="6"/>
+    <rect x="404" y="262" width="20" height="30" rx="6" fill="#e3a84f" stroke="#1b2a22" stroke-width="4"/>
+    <rect x="404" y="366" width="20" height="30" rx="6" fill="#e3a84f" stroke="#1b2a22" stroke-width="4"/>
+  </g>
+  <!-- apple -->
+  <circle cx="636" cy="448" r="38" fill="#c85a38" stroke="#1b2a22" stroke-width="5"/>
+  <path d="M636 412c2-16 12-24 24-26M642 414c8-12 22-18 34-14" fill="none" stroke="#2f5d50" stroke-width="6" stroke-linecap="round"/>
+  <path d="M646 428c8 10 10 24 2 36" fill="none" stroke="#f3b184" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+  <!-- flowers -->
+  <g>
+    <circle cx="142" cy="446" r="9" fill="#e3a84f"/>
+    <circle cx="162" cy="430" r="7" fill="#fbf8f1"/>
+    <circle cx="128" cy="424" r="7" fill="#fbf8f1"/>
+    <circle cx="146" cy="418" r="7" fill="#fbf8f1"/>
+    <circle cx="146" cy="440" r="7" fill="#fbf8f1"/>
+    <circle cx="146" cy="432" r="8" fill="#e3a84f"/>
+  </g>
+  <circle cx="700" cy="130" r="34" fill="#e3a84f" opacity=".85"/>
+</svg>

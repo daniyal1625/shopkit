@@ -1,0 +1,77 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Lint, typecheck, test, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: shopkit
+          POSTGRES_PASSWORD: shopkit
+          POSTGRES_DB: shopkit
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U shopkit -d shopkit"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env:
+      APP_URL: http://localhost:3001
+      DATABASE_URL: postgresql://shopkit:shopkit@localhost:5432/shopkit
+      TEST_DATABASE_URL: postgresql://shopkit:shopkit@localhost:5432/shopkit_test
+      SESSION_SECRET: 4f8a1c9e2b7d6053a1e4c8f2b9d70635e1a4c7f0b3d6e9a2c5f8b1d4e7a0c3f6
+      MOCK_WEBHOOK_SECRET: 9b3e7a1c5d8f2046b9e3a7c1d5f82046
+      PAYMENT_PROVIDER: mock
+      PAYMENT_SESSION_TTL_SECONDS: "1800"
+      UPLOAD_DIR: ./data/uploads
+      ADMIN_EMAIL: admin@example.com
+      ADMIN_PASSWORD: shopkit-demo-pass-2026
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Create test database
+        run: PGPASSWORD=shopkit psql -h localhost -U shopkit -d shopkit -c 'CREATE DATABASE shopkit_test OWNER shopkit;'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test (unit + integration)
+        run: npm run test
+
+      - name: Build
+        run: npm run build
+
+      - name: Production dependency audit
+        run: npm run audit:prod

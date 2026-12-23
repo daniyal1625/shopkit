@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Oak desk riser illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eef0e4"/>
+      <stop offset="1" stop-color="#dde3d2"/>
+    </linearGradient>
+    <linearGradient id="oak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9a86c"/>
+      <stop offset="1" stop-color="#b07c44"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="280" r="205" fill="#f8f6ee"/>
+  <!-- desk -->
+  <rect y="486" width="800" height="114" fill="#c9b79c"/>
+  <rect y="486" width="800" height="8" fill="#b5a184"/>
+  <!-- monitor -->
+  <rect x="228" y="118" width="344" height="212" rx="18" fill="#1b2a22"/>
+  <rect x="244" y="134" width="312" height="180" rx="8" fill="#f7f4ea"/>
+  <rect x="264" y="156" width="118" height="14" rx="7" fill="#c85a38"/>
+  <rect x="264" y="184" width="220" height="10" rx="5" fill="#cfd8cf"/>
+  <rect x="264" y="204" width="180" height="10" rx="5" fill="#dfe8df"/>
+  <rect x="264" y="236" width="84" height="56" rx="8" fill="#e3a84f" opacity=".85"/>
+  <rect x="360" y="236" width="84" height="56" rx="8" fill="#2f5d50" opacity=".8"/>
+  <rect x="456" y="236" width="84" height="56" rx="8" fill="#dfe8df"/>
+  <rect x="374" y="330" width="52" height="34" fill="#2c4238"/>
+  <!-- riser -->
+  <rect x="176" y="362" width="448" height="30" rx="10" fill="url(#oak)"/>
+  <path d="M196 392h408l-14 26H210z" fill="#9c6b38"/>
+  <rect x="196" y="418" width="26" height="68" rx="6" fill="#a97540"/>
+  <rect x="578" y="418" width="26" height="68" rx="6" fill="#a97540"/>
+  <path d="M240 372h120M420 380h140M300 384h70" stroke="#f1d3a8" stroke-width="4" stroke-linecap="round" opacity=".55" fill="none"/>
+  <!-- keyboard -->
+  <rect x="262" y="446" width="280" height="34" rx="10" fill="#fbf8f1" stroke="#1b2a22" stroke-width="4"/>
+  <g fill="#cfc6b4">
+    <rect x="278" y="456" width="22" height="12" rx="3"/><rect x="306" y="456" width="22" height="12" rx="3"/><rect x="334" y="456" width="22" height="12" rx="3"/><rect x="362" y="456" width="22" height="12" rx="3"/><rect x="390" y="456" width="22" height="12" rx="3"/><rect x="418" y="456" width="22" height="12" rx="3"/><rect x="446" y="456" width="22" height="12" rx="3"/><rect x="474" y="456" width="50" height="12" rx="3"/>
+  </g>
+  <!-- plant -->
+  <path d="M634 412c0-22 12-36 30-36s30 14 30 36l-6 34c-2 10-10 16-20 16h-8c-10 0-18-6-20-16z" fill="#c85a38"/>
+  <path d="M664 376c-4-34 4-58 18-78" stroke="#2f5d50" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <ellipse cx="682" cy="300" rx="26" ry="13" transform="rotate(-38 682 300)" fill="#4f7a68"/>
+  <ellipse cx="646" cy="318" rx="24" ry="12" transform="rotate(26 646 318)" fill="#2f5d50"/>
+  <ellipse cx="684" cy="346" rx="24" ry="12" transform="rotate(-14 684 346)" fill="#dfe8df" stroke="#2f5d50" stroke-width="3"/>
+  <!-- mug -->
+  <path d="M136 408h62l-6 56c-2 12-10 20-22 20h-6c-12 0-20-8-22-20z" fill="#fbf8f1" stroke="#2f5d50" stroke-width="4"/>
+  <path d="M198 422c18 0 26 12 24 26-2 12-12 20-28 18" stroke="#2f5d50" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>
